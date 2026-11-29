@@ -2366,24 +2366,59 @@
     "attempts": 0
   },
   {
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbDhUX2pWbWNyTTNGUEc4RW1tMjdaYWV0Q2U0TFVTd1FWMHEtdjhydFBRSzRYOVo2WDZ2WGZNU1k0RTh6QUp6Zi1wRS1sMXlVMm9KcWtETkQycWVHOG9UOVNPaDZEYWdZS1JzekdDZFFQelJrVFdEbExUenZmNUVGbkdmWk1RbjQzWkRCMUh2VkxIU3VoQzFfY1NhWUEwTFl5b19HeU5IMUF1bF85V25qRWVCS1hudDRhclhOaXhmZ1czRS1wSnpSN3VqVFFFdzhM",
-    "title": "Massachusetts State Police respond to multi-vehicle crash with injuries that has shutdown lanes on I-495 - Fall River Reporter",
-    "published": "2026-11-27T12:52:28+00:00",
-    "source": "google-news:pedestrian killed \"Rhode Island\"",
-    "attempts": 2
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT0h6VFlFWDNRTHpqbmJ0WV9ONXA2RkQ2UmpJQURra0Y3NzdQamgzcmhKVmhYSk9XT2Zmam10SGd2OU9WVnluZlZzNWxiU0x0c1ZqSmhtOFpCYWRXblFsRUlHRzV2dUc5WU9PZWFOOEk5dDd2T2J4alVnODNCbUJTbHhORDJCQ05BLUxDOFBNOTM1Wm5FWUt6X3NMeTVkcktKclU3T1cwS3JjT096aVhpd1dEdDNxOGNSWHpzRndKQXhXUlRTUl9LYlhxbnRrSlBtNHptNHRn",
-    "title": "Stoughton man arrested in connection with hit-and-run that seriously injured pedestrian in Bridgewater - News Link Live",
-    "published": "2026-11-26T15:07:42+00:00",
-    "source": "google-news:hit-and-run pedestrian \"Rhode Island\"",
-    "attempts": 2
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQk95djRUcUhzTkdFempSSFpRYXA0a0NXTFRManhUcVE1TDhnakw0RVpHSmFwR29DcVZYdTFKQ0JPWC1sbGllZ293WG9CYVhRTEFETGRQRnY2N3BLWVpVZllsQWlZOFR0QWFzQWFFTmVlbWlOZUVnZHVTTzFJX3VRa2tRMEpFWlk1WnJmOVJncXg3ZnhSSUxuRGpIU2Z5aEkycGVteWRxa3JhX28wRmlXVVEybFBkWjk2QWhrbA",
     "title": "Dartmouth sheep Kiki rolls into spotlight with motorized wheelchair and new tech - WLNE-TV (ABC6)",
     "published": "2026-11-26T10:25:21+00:00",
     "source": "google-news:(scooter OR wheelchair) (struck OR hit) car \"Rhode Island\"",
+    "attempts": 2
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQkoxUVBGVXRnVGVmOW9EaTlYc3E0cmFGNFFpVWljMmpWWFNSd0ZOVzFEWXF0Qmt1R0JIU2cxOFptblpLSmIxQUFsOVlMM3k1QjFZLW94bmtGVUZQNDRUZ19qbUM2MWN2QWJoS3F3aTUtZG9jTHJLUlNIeWwzRVV6RGpjRWctTjJBWFhjSTNkYm5GNkRnSVBMVGM2Q3NuOGlRdi1ZQTdfcmZ2azQ1VGR4ZmRCeEl1cW5lWUZjTS1MNXdnd1VpMEVsLVE0eXZoaWgzbnhqa0k4TXAxSDAwMkE",
+    "title": "Sheriff Seeks ID of Pedestrian Killed Crossing State Route 4 in Liberty Township - NewsBreak: Local News & Alerts",
+    "published": "2026-11-28T06:29:06+00:00",
+    "source": "google-news:pedestrian struck \"Rhode Island\"",
+    "attempts": 1
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qME5rcGY4Q3NSTElCbS1oTGdrWGdIYUctVTEzYWRKZ0NPTUp6NGNfU2hGbnduZmNyRGtnd3pIS3JvWk5DVXp4NHEzWEVNREhzaWZjeE1yVm0yZnFUMHl2ZjZ5a01NNUFscDk1aGlaTEphRVUyTGRxaEc2bmZwQQ",
+    "title": "1 dead, 1 seriously injured when car severs utility pole in early morning crash - WCVB",
+    "published": "2026-11-29T16:26:00+00:00",
+    "source": "google-news:pedestrian killed \"Rhode Island\"",
+    "attempts": 1
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbzFUM3RrX29OWjB3UDZnTjhfdVp1UXFsUzVqdU42T3R6d1Q3aGZMaFNPblNnZF92U2FaVHJKSnRwY1JCalNFYzZ4YmotX2ZieEhlUW1SZjZDUHdsQWNyN2I3ZV83RnFob1FOeGhEdWwxQjVpYXRWVm52ckxVamJPcGxjOWwwZzdHRGlBNnlRelVPMDNwTjdEVHM3eFZMcTN1QWhpcnlRUml0aXJWdXFBWmUxMjdhR0FoN2ZEa2gzcWllZ01P0gHYAUFVX3lxTE4yUFVOMEl2Q1A5U1BKZ2diVGU2djBnM0pyYmFST2I2ZXVNRHVncmRyUXNqZTQtcTZWYmF3R0JSVXNNSVBKeGV0MHNYNE5WMWlpOUhaNTN6RnhXN0lIQ19oMjhTMHI5TW96ZTFJSG5mZWRYUzRLR0h0T3U0NmFXbDdReTR5S2c2RkJWSG5MYk9Wb2xUNDFDYVBvcjBEWHM4RmtqUkdhenpOZWJmZWo2emF1dzdqMWtEY1RVTEQzNkNNTmZadl9HVVprWXRBZ25lRW8ySUlQdHFKLQ",
+    "title": "1 killed, another seriously injured in single-car crash in Norton - Boston 25 News",
+    "published": "2026-11-29T16:17:12+00:00",
+    "source": "google-news:pedestrian killed \"Rhode Island\"",
+    "attempts": 1
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTlFPU29weG1MQkNjeUJxaE9RVWQ1Z2U3cEQzNVFEcXNjeV8zUXRLX0lmSWJEeEwwNEk2dkVKOWdkVjZzU0FKX0dFQVU2dTdDLXVDTTFXUGFmZnFqWk9mYWlGdWRrN0hfODJMQ0plY3FtbkQyNjY0eU0zSXBQNDVLWkZYYUFISC0wNmNRWnp4a0puMkM0cXNYTnZB",
+    "title": "Pedestrian killed in Orangeburg hit-and-run - The Times and Democrat",
+    "published": "2026-11-29T14:58:00+00:00",
+    "source": "google-news:pedestrian killed \"Rhode Island\"",
+    "attempts": 1
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk5UX29faFFNbEg2STc5SlBnWjFuZGhwWU11WXRGbkVHd3VTeUtNRVd2MTJ2V1MxYWZZSFNISmdxSzhkYU1jSU9fZURnT3RKdDVfSDJpV0hiTUtkdXBOakhSQVkzcmd5akh0RmhrR280SzNGcGpoVzZJRTBiYko5T3JKNnhYQjljT3ZsclhVcEJQSXJjalBHQ0Z3",
+    "title": "Crown Point police search for hit-and-run driver who left pedestrian seriously injured - nwitimes.com",
+    "published": "2026-11-28T22:15:00+00:00",
+    "source": "google-news:hit-and-run pedestrian \"Rhode Island\"",
+    "attempts": 1
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HSnlDNGRLRUlkcTdyTkdyenM4V3NxX1BmSXdrX2lqcENMOW05b0l0elpxYVpCWExZNllYMFNSaGpIb1I4U2h2RXBtVFBiWmVSMnNFVDZsRWNpdUJDQUptaTBjQkp1NGRWaUM0bUlZbjE1YVctQjNB",
+    "title": "Image of Crown Point Police Department hit-and-run suspect vehicle - nwitimes.com",
+    "published": "2026-11-28T21:49:56+00:00",
+    "source": "google-news:hit-and-run pedestrian \"Rhode Island\"",
+    "attempts": 1
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa3lZS2E2ZHZrdGFKdlRZOXRPMDV4RmZkNkNfUXRzNGRZQ195X3NqVTV1bEY2NlM4TVlzVmt2bHRPN0FlSFRoYWRvX0ladnRyZzhoc2FyZWFldUt5a0lZMlF3cUlZLUM5aU40R3cwSVd2TnEyWjh6WS1rM3VWcmpwYTNQZFMta3FhM09hRXRBZlJjYWRSdlRHSV9LdndoNW13NmtUQkZMcm11T0d6ODNUMm13ZnVaZ3Z5M20xZVJDbnVvMUZjZmh2ZndVT3NOSzBHTTlhUV9tLXdKdUNEcnpmb21CWlRZR19xem9TLQ",
+    "title": "Raleigh woman accused in fatal Thanksgiving crash faced prior DWI charges, records show - NewsBreak: Local News & Alerts",
+    "published": "2026-11-27T16:10:26+00:00",
+    "source": "google-news:hit-and-run pedestrian \"Rhode Island\"",
     "attempts": 1
   }
 ]
