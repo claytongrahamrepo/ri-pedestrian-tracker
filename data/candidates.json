@@ -2366,163 +2366,121 @@
     "attempts": 0
   },
   {
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NSkdCWWVRdlI3V3BVdmgwdlhabXUybWgwRkNMeG1tb25QYnRjamRjTVZSTkdIUFpKMFlDLXJCQThweWtkUVd2a2NmMmNIeGNfaktWcWpRQldPN2xyTzBXQm5EWTZHVUpOcDN1TUJ0SWhIVl8tN1Nlag",
-    "title": "Pedestrian Hit, Greenwich Avenue Closed Dec. 3 - WarwickPost.com",
-    "published": "2026-12-03T15:08:45+00:00",
-    "source": "google-news:pedestrian struck \"Rhode Island\"",
-    "attempts": 2
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbXdEcF8tUnRyelc2cVFzaUZBYy1ZVDktVE9HUHJBT29WOWhfb3BDdEZndkV2d2JMYWl0SUhQcGZmTzN2LUpLZUJOeXJmeEJjVlRiYnBOVVZWN1NTSUtDWkhhUXRXNTYwREpQQkl0cGV3b2hYeFo3dllNajlXUjFnOUNUNVHSAYoBQVVfeXFMTzc5bmpRcFRSLVhQWlE3Qi10OC0zdGVNWXV2MzQ4XzVSenZwMFY4VEdBcDhCUDhMNWVINm5uZWZhZnpydE5PaUFsSktyb3RPUG01TzBQVG1sSlZVZXBDLUZHSVdKTWJTaHBnSzlLbWtwR0NvQnVNSERGQ3hXeUVZWnU1c0tvelppWXJ3",
-    "title": "Man found dead in Chelsea after suspected hit-and-run in NYC - ABC7 New York",
-    "published": "2026-12-03T16:58:04+00:00",
-    "source": "google-news:pedestrian struck \"Rhode Island\"",
-    "attempts": 2
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc211bXh4eWV3dDY0Rlptam9SUjhWMEZsdkh1R0NaQ21hMFFxbDZXVHdzbWhlRkk3VXVPczQycmowZUg5RUNuYjRNcWVLN2ZLR2QyV2VLUF9fdnJyM2N4U1RZWnBsdTVFejJXNWUybURNazhFRTFkTHFmLWlDWThfV2RaTWhfR1NMZ2Vfa3ZvbHdFZTUwcDRWWDUxUTdwSzRRVFh0WGZhenNKVHhDRGRtTE5HRG52NzRRVjJ0QS03clp6TXUzZ2FHbXpER1prLVU",
-    "title": "Man hospitalized after being struck by vehicle in Fairfax County - NewsBreak: Local News & Alerts",
-    "published": "2026-12-04T13:54:01+00:00",
-    "source": "google-news:pedestrian struck \"Rhode Island\"",
-    "attempts": 2
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOEJjODZjYk5nTXExcUFNOVFCN21jSEpOelpVUWN4cjQ0OTBpVFozUnR4OXJ6d015TmRCR0RPaTZxVjRUNU5HZk9IM1JwY0tPTzY1SzUwSlZ3VXBaQjdJeTVCZnZFYW1ZYVVXVUx3QUhLMWlHX3hyVDRsMGM1MnRXWWJkSXNHb2hFcEFKZUNDekJvQknSAagBQVVfeXFMTWpORndNR3hjSDVzRWwxSlA3bWVMMlVpNUZwSWFiQUthbUNaMmFGdzdmcXh2UVh1WVNWTkh0dTY4Q2RMOGZuN0lZZlJsWnU0WVhVNzlaZkl2LUk2dWJ3NlBPQW5xUFBsbzlxRjY2ZlJFNVBmRDFLenkzR0I5QUtTRld1OGstN1g1dTR6Wjd4TVg4cnd0SURWdy1fZk5YN1J1cHYwX1lpSlQz",
-    "title": "Providence Man Killed In Fiery Massachusetts Crash - Patch",
-    "published": "2026-12-04T15:21:31+00:00",
-    "source": "google-news:pedestrian killed \"Rhode Island\"",
-    "attempts": 2
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdFlTYUN3Rm5ZQVllcDQ1cmlaQW85eEdfanNNTlhEczZXWTM4ZjZjclZjb0doc2NvSHFjYlN4bVc4OXUwUjA4OHpWam8yb25CSTZYZmxnTVNVNzhYQ29LYno4d295MFR3VUx2TE9RaUZILVh6WUs5Q0I1QjdDNXdTM2ZMSUI",
-    "title": "Rhode Island man dies after crashing into woods along I-495 - Yahoo",
-    "published": "2026-12-03T00:37:00+00:00",
-    "source": "google-news:pedestrian killed \"Rhode Island\"",
-    "attempts": 2
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVDcxS2N5VzVhaS16ejNDUmJ4ZnFZaXJVeTQ2eDRRal9PQU16RHdfaXJoWFQ0WlY4NlBxbU1aeElMeEE0V25YTmE0NUNHcmZPMW1scEdRVS1tcWg1S0pYSDJpLU1hb0lfUFBRZUdkMm5nNkY5dkVRamhMTEsxNlhUWDNMZmNqM2lNbmVWLTBLemNTaFVHMWJ30gGwAUFVX3lxTE8zd0tJVjIwZWhTZmg3VmZHdmxhd1B2aUFneXVxRzhYRndzSTFpMDhxRjh6MzZGYzlIem93MGQtY0pMRjVxNVdxVTlOaldPS1FvbUxwZ1ctZERGWTVTN1dBQTVETG14SWtjeHMwMmo3SFdsQll4aFNDTlJMWWdVOFJSb0V5MEo0eEZOeXU2TFpBaVBaNl8ya3UyNHplWlBjVDhQN1pQdW9vOHFaRUdHN0ND",
-    "title": "Woman Struck By Car After Exiting RIPTA Bus In Warwick: Cops - Patch",
-    "published": "2026-12-03T14:55:07+00:00",
-    "source": "google-news:pedestrian killed \"Rhode Island\"",
-    "attempts": 2
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaUVsWFlNS2w0Tnh0UTFmd0MyZ24wSFNZRUFEcFU3WDRDZDNKY1Y0Y1E4M09sd0Y2TUU3Y2RrLUg5UU1tTXQ2SXlpc29GQmZtTGlVWlRQZVNzeG5fNFlhWGtfajUxNmFhNFZwMF80Zy1nY1ViY2RmclNydmNIaFEwZmFZbDNWLUYxbmlxOTVB",
-    "title": "Woman struck, seriously injured by car in Warwick - Yahoo",
-    "published": "2026-12-03T14:44:11+00:00",
-    "source": "google-news:pedestrian killed \"Rhode Island\"",
-    "attempts": 2
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR3dMektNaXY5Yzd6QTAtcndnNGpNRzNWVGdSRmJPNnI2ck9nOVFFTzZRcVFRQnlxYUtFb3AxVVFvUXgzOUtSNDgwZmxyOWEtekl2Sk8xTU5mRkNXZFYycjhWTUJ4NGRfb1RFV21tbllHQ3ZwOEhfNEkzdHRjNzhBR01vNzFBSlhLMFFQZ3MyT0FtWWplakdnc0FR",
-    "title": "Man Killed, Two Others Injured in Deadly Collision - NewsBreak: Local News & Alerts",
-    "published": "2026-12-04T05:25:10+00:00",
-    "source": "google-news:pedestrian killed \"Rhode Island\"",
-    "attempts": 2
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQcXI2N0l2dkZUaElKcXpPQkJGMHZURE5VdzhTQzVoN1ZEeVFiOGpDb3FmSm14Z3hXXzFCUW5aRkpGMy1YNHp1cU5lYU5uMFdGZjRwcHhYMkN3Rm9IYUJpZjJ2ZFFqdG9RdVIwYWRHS2dyZkJoblBzc1lHUWxRV0ZJdGxiY0h0cm1LVlZNLVV6eTNJX05MckRseXY3cW9IbkxKNHdRMHl1UXpDYzdSLVZDR25TQ0xDSXBIZm9ocUFDTzZSZnFmZXNJMFZGVVNJc1RSTjhKTUctTnNyVFRiMXB3dzFOZktFQllGQ2lDMmYxYTB4UEg4WlE5ZXdCSnpBVjJS",
-    "title": "New London man arrested after Groton hit-and-run crash that killed pedestrian - fox61.com",
-    "published": "2026-12-03T03:38:00+00:00",
-    "source": "google-news:hit-and-run pedestrian \"Rhode Island\"",
-    "attempts": 2
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWmxlSGNFZlluRFBWUFpmYUROaGxvS08xX3I4MDdVWDRJQ01qa1dpNHhMZktHNzlLSm5IQnhIenI0V09oZkJfR3VoWVdVZjB5YnNwdlZnR0p5dlp0SXl6SG11MUg5MXc0bGo2WWRxZGFEVFJBMnVDSkl2Z1NoSGtJeG5JNWxwNURQTjBZb3I3RUVFZk9UblgyN2xGaVUtV3JuY1lkN0J0MEJMc21STmllMmp0NVRaVFBkai1KUVExLXBlY2dFVmZZRV9ic1RmLU1hYUE",
-    "title": "Woman killed in suspected hit-and-run near Eriksdale - Winnipeg Sun",
-    "published": "2026-12-02T08:00:00+00:00",
-    "source": "google-news:hit-and-run pedestrian \"Rhode Island\"",
-    "attempts": 2
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ0diVmhCeTd5Y041SVNFX0dTVWhJSm9hSEpjQk5FbmRFX0hoeDRzUG4tZDdHOGppVXl2eHUwRV9jdnpDNmVWLWZIelVmcXVJS2QyVEZSZjFlRFk5WDAydEE4Y3JIa29hR0E1LTNxb0xaSmM4NEdTYk1jR3pNc1VJSnlVWU11VGFZNVJqVUVidlRualB0UXRjWjRxZUN3U0FmaE4tU29xV2hOZUU4NHpWd1BqQVRHLUlWUTBGeDdLNnF5ekJ5S19ULTQwaG1GT1JaNHdlQg",
-    "title": "Driver sought in south Sacramento hit-and-run that killed pedestrian, 63 - NewsBreak: Local News & Alerts",
-    "published": "2026-12-03T17:18:06+00:00",
-    "source": "google-news:hit-and-run pedestrian \"Rhode Island\"",
-    "attempts": 2
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUzZadm55S3JwbnVoZUUxNC1IWGJGLUJjcW5panhid2hmUmZxZURlT254T0xCLXIydkZVXy1VdDNhQzdOeDVobllIRTg3Z01RM1dkMEZwR2xqRVc1TFJYVWJ6VlBYS2RFMjFSaHlyS0VNbVM2Z3ZXS1Jhd1lPV0hXNmFnV2xybjlDbVlNalVubF92eHE0OVpMRUp4SkYxT3hiR0RSTDR0VlhDUzR0OTlPdEkxOUdEa3hmb0x5ZnNQeGdhdw",
-    "title": "Memphis Police Officer Charged After Bicyclist Killed in Crash - NewsBreak: Local News & Alerts",
-    "published": "2026-12-04T09:50:39+00:00",
-    "source": "google-news:(cyclist OR bicyclist) (struck OR hit OR killed OR injured) \"Rhode Island\"",
-    "attempts": 2
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMHY1NUFmeEtZbXlMdXpuZ0YtLXEtQlNZWUd6M2ZBWXVlMEhrTDZNVU82LWw0OTFkSEFzQ0JTc1ptZXZCYTRmOWowNV93Ty1fRmhsZG90NENvakQ0TEF2ZVZQUndGc3ZzYVpCdDBDU3RXSUpMQ1doYUs0MG5id2VWOW5DSUdtYjZ1ZlRvdWJfY0NveE5haVVKdU40cUZ6N2VyQlV6cEl6SHlGZUlHak92akpSLUFEM0ZCSnp3",
     "title": "Pedestrian killed after being struck by vehicle in Monroe County - NewsBreak: Local News & Alerts",
     "published": "2026-12-05T14:40:45+00:00",
     "source": "google-news:pedestrian struck \"Rhode Island\"",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNzlXMzBPN0J2alQtSmlOTW9BaFZLajRuTmE5QWNhTGFWYUlhb1NDY0tIYXhjeEp3dWJBdVhRd2dHYVI3MXB4VVZQUVRkZWFjbGhrU1ducGFWbWw4cEhLV0FTb2tBU29vWXJad1NPWXdIa3YwUWYxOGFwal9Na0xXWGE1NTNJcWRJdXV6YmI1aUR5Vkx3dFp6WWRNUkVXWk9sNk9BOUg0a1pFNi00dEREbF9wX0NwdERpcWJ3Y3FyZWd4cnJKSFItRG5n",
     "title": "Driver hits pedestrian in downtown Atlanta chase before GSP arrest - NewsBreak: Local News & Alerts",
     "published": "2026-12-04T03:42:52+00:00",
     "source": "google-news:pedestrian struck \"Rhode Island\"",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUF9keU9LMjd1dHRxRHhGT3dZUGxWa1JPMTRUcnAwNzI0NEZ2Vmg2UHFzaTFmeEpVYmdDYjdwdnAxMXJrOGNiTFdVQ3RNS2duZjNaOElvVXpmU3AtaFlmeGE3NU44Qjl4bnRGT2l5XzExb1Zwa2RTaU5rb3RZaFBQQnp1M2U3cDVtSkU4ZGdRdVpEbDAyTTZMNExSdVlTdUdTRE9YVFp5WFNWa052dkZB",
     "title": "‘He Had So Much Life Ahead Of Him’: Teen Killed In Fiery I-495 Hopkinton Crash Mourned - DailyVoice.com",
     "published": "2026-12-04T21:55:52+00:00",
     "source": "google-news:pedestrian killed \"Rhode Island\"",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdHhqaHlWcnpMVDh2SG9QbjNMWFdqSkJ1SjV4ZHR4eUw2aFdhVG1YVjVvc0xaVnFheHg2eUVtM2NxSGRfNHdvbTZBOFBLb2VqQWw2TlRjOFRhUF9sV0xscjNWV19PaWk2RTZ1d05YaXNjamExV0RyNDRCc2w5YUg4YWw3U2R0UjZUeFBicDlwbkRyOHNkMWEtSVNTRUpuck5MdEhVbENlWlJORW5oTXcyaQ",
     "title": "Vernon pedestrian killed in crash on Talcottville Road, police say - CT Insider",
     "published": "2026-12-05T01:58:29+00:00",
     "source": "google-news:pedestrian killed \"Rhode Island\"",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQR0VwSzl3bEFCTWpENVd5bW5UZ0d5aUowS3piVUxFR3NwaERRb09DaXJmYzlXN1N5cmtla1NyT3dmNWtjLXFXVUhoNllZRVplaVJ6dlZXU2otX29vTEs4cE1uNXF0bUVJX3VWdWlKVGs2aGVrX1JqbWFXUUNZZE9IVnZXZ0t4bzBBTm9BSExHNDltSk9rSjM4a204aXVCNllJd09PdWw5LUNpNFNKbTFFMlVCaEhxYVZNWE1VZ3ZJT0x6TWg3U3VKelVZRFB4cHdhclRDUXNjUDVteS1HWTBabzJhbw",
     "title": "Pedestrian killed in Waterloo intersection collision - The Record",
     "published": "2026-12-05T16:42:00+00:00",
     "source": "google-news:pedestrian killed \"Rhode Island\"",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQamJucWdUTTFxRkc5c19kUU53Y2lVZlVDc09zbkcyMGxsQUFjcDBkX1k1WDdGWGRSZ3BkX1Q3WDRnbXNwc2QySFRic2hYb2ZSZXBVbGxFTlB1N092Q3g4MUFic1Z0MTBQWllValprTGhLQzJBcG5JQ08zUEs3SjFiekVFTXZudUpteFJJd0dTNV9HYk1kOUlOWEFyWHVQZF9BMlNlcUxNLWl0UnpLN3dPaFJRSFpYZXNOaFEzUFFIMEZ3NzA",
     "title": "68-Year-Old Woman Dies in Crash at Busy Twin Cities Interchange - NewsBreak: Local News & Alerts",
     "published": "2026-12-04T13:20:05+00:00",
     "source": "google-news:pedestrian killed \"Rhode Island\"",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObTVDUU5DZW1tQ3NvZEZreWdMT1htLTlWRHN1NW1XZkZ0Rkxib1hrTWdpNDJ1VzcxVzlaZXkyMVZwb1pCZmN6YlM0SjBMajIwbjRoS1ZZVTZocDZjaVVIMTN4YWdIMkdieVcyaDdhbG1FVnNMMEMtM0pGRnlhZEEzLVJRbzNZWFhpWDd3Y3Q3Rjh2UzFBdmlMR2hObE53b05yc1hNeWlubUczZW1JVDJmbU9pY2V4V096NEthbFFOSGZETUk",
     "title": "Man charged more than 3 years after deadly hit-and-run in Hunts Point - NewsBreak: Local News & Alerts",
     "published": "2026-12-03T02:37:12+00:00",
     "source": "google-news:pedestrian killed \"Rhode Island\"",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVUM3UFFiWUsxVW5DalVYOXRLa0FzSHNaeklyVzR3TE0tamQyZDR0b0JqQTlKd3VMaDhHaFE4Y2IyUGJGeHREMjVtc01SM0JrTGZoZE9YallGOFdNNk9PLTRLdHFCcFg1ZUY5bDBoYW5yRjNRc3dkWWVENHhGeW5YbF8wbWNSdUNCN0lSLXlEOHlJS1BwZVN3UjNCUjN1RThneGNhV1ZacTVrQVFrbzMtUnZXYXM0RWRTQmUtMGlLY3RQYUhRVzJ2Vk1kYldhUQ",
     "title": "Driver arrested after hit-and-run of student near Modesto High School - NewsBreak: Local News & Alerts",
     "published": "2026-12-05T01:00:04+00:00",
     "source": "google-news:pedestrian \"hit by a car\" \"Rhode Island\"",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPejMyWWFTUWhZNVV1dlJQYmdHeGRiVmo0N3FWQ1M3OHZRb3U1cldxaEtGaXdmSXRoalNuTS10Mk5MT1hXdU9scUt0VmVITDdvTE83V3M4UEFxRkNXZjRWYmhYZFVneTVSMWotczd5MWpUR25VeFBuNjFQTHZYRFRRdWhsUmNMdFpZd3BPTDVjQTU1MG1pazZtb3c0SF9hN21QYUVqd3Fxc1V5dlJfaVY1bkxRWjFRbzZhNDNMTjJ2Mi15SEd3cTAyUHhhWVlObzNNR09hRlotSkJPT0pY",
     "title": "A Pickering woman was arrested and charged in a hit-and-run death in Richmond Hill - YorkRegion.com",
     "published": "2026-12-04T20:10:00+00:00",
     "source": "google-news:hit-and-run pedestrian \"Rhode Island\"",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS3BlczQ3eGZiekNhU0NIV1l1N1dwN3YwWTZtZTFCcF9ORVI1dXdudFczWnhnenJUYmlSRlkwS19EN3Rvb0FwVmZDMkl4RENHQ2RQUmk4ZTZnWVRlQm1pYVZNRmJySGVkaW0yN3plMjFiTVVoVTJZMTZ2cjN1T1hOZjc0Q2ZwcG1YZVlLWkdQVk9GLVUzNE9NSEZXY0lMRndxNU9rU0pldXRsUTcyVDVOZV9fcV9iQQ",
     "title": "New London man arrested in connection with fatal hit-and-run in Groton - NewsBreak: Local News & Alerts",
     "published": "2026-12-03T02:54:52+00:00",
     "source": "google-news:hit-and-run pedestrian \"Rhode Island\"",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQlZfdlNGRmlGamVUbnV1eHVmcGZZQzMtYnN1eUVtdGZsVE4zVmExejE4a21zcjduT1RtUEFlVDY2QXNFY0xXTndCclJrT0hTZnhSWjVTb0h0dVN2YVM5UUJjVFBVc3RzanpMd3Z2dXJSZ1F6bHVjb1NHX2FtY0VqLWtCQnVIOUZQRzlmOW9WclRhN0VyUGZ4SVdYQnd3dEZuc2Ztbk85WDk3TTZhRWstVllHSTJIUHVOSnhjQw",
     "title": "Police: Person in wheelchair struck, killed in east Indianapolis crash - NewsBreak: Local News & Alerts",
     "published": "2026-12-05T01:13:07+00:00",
+    "source": "google-news:(scooter OR wheelchair) (struck OR hit) car \"Rhode Island\"",
+    "attempts": 2
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVDVaUjRjUjlsd2o4RUNSeHFTQVQ2MnZ5YUpnSWU2R3ZWbkUtYTJKRk51TGYySk41Y0FHSlVJYkd5a1hSM3VFbVpBWU5oS3BIS2VPRXdvZ0FXdC1Cc24zSDlsRFkzc3F3Sk4weExRb0k2bDNwN1pJZWZwdmZvNmZ1UHQ0cGNSdzdOdm5jR3B3YlkzTUJ4bDVwcDhzSFphb0JDRGJNdHJqWmdvbDdyZ0Y2MVBMaDB6R3I1WjltcTF6cWRRbzFmNFpCekx6cWlKdXdTZldsNXdnZHo2OW42cU1DY1BYc2V1eWYzZUtwRUliWW05T3B2MmwxSEtyLTZsUlcycjFZ",
+    "title": "Man injured after being struck by a car in Pawtucket hit-and-run - WJAR",
+    "published": "2026-12-06T03:55:09+00:00",
+    "source": "google-news:pedestrian struck \"Rhode Island\"",
+    "attempts": 1
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMXpnMDJWYmVUMUpGNk5ocFd6THUyVlBBcVNicHNsekZGc3NHNGllakVsaUxSM2cxU1FNQ0tYSXhDQmtTeE1ValFaZXlNclliODM1VmJ3V0ZnbG1HYmJKVDRBalFPSlV4YVlGMy1INENDMjFKZlBXU0tYSnFOT01uWmhCMG1Wd05BV0tXWlJ6dHRmLVVpalNZZ2EtSUpaX0FwTThV",
+    "title": "Driver sought after pedestrian killed off Jack Warner Parkway - Dothan Eagle",
+    "published": "2026-12-05T22:27:03+00:00",
+    "source": "google-news:pedestrian killed \"Rhode Island\"",
+    "attempts": 1
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPa2RmMVdvVXBXc3p0dGc1TDRBd0RIU2hnZkNUYUJwRjFnT2VUNTAtV3pTaTcyQ3hjb0ZOQkVNR2xhYVg1TTFnX2UtWDgxQTJFQ0tHV0Npc2d3Ui1weDJhbEp1OVNDWEZTaktjdEFIMnRCbWxXb0ZSODVGc3dYbk5OMXlzT3l0OEZneFg2VnVrbXNCTGNTcmFaVGdmeUZFQTY2b2QyRW5EdVZuUzJGbHc2OGdpNG5CVi1HMFQ5T1h5SXh6Nkt5anJ1TFZyT2NoN0tVU3NDemJJYkV2dGdSMHBSeC1Ed0w",
+    "title": "Woman hit, killed by SUV while trying to slow traffic after hit-and-run crash on East Loop, HPD says - NewsBreak: Local News & Alerts",
+    "published": "2026-12-06T04:45:49+00:00",
+    "source": "google-news:pedestrian killed \"Rhode Island\"",
+    "attempts": 1
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYy1HdEh1cXBWcnVvNE5TX1RvSk5vUVVGTVE4SXpCYzVIeVc0NThYd3ZiR1RGLUJmaGluWlltd25Oc2hnSV8xbHZWVVFhQWhVYjc0bEZPT3hJWDNrQWhRTS1JSHRPeHp2andtSGtKT05DNVNKWjdzQXVTNVA2cENKZ0l4SkN3SkprNWlOd1ZqekNxcWV5dklxVGNMX0ZDZ1RWck8wakw4OElUc0JyZmxnQU9VcmZPQm5FRTBwdWRJVk5mZw",
+    "title": "East Providence home deemed unsafe after 2 trucks crash into it - NewsBreak: Local News & Alerts",
+    "published": "2026-12-06T00:32:45+00:00",
+    "source": "google-news:pedestrian killed \"Rhode Island\"",
+    "attempts": 1
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWWVoUEFncXJocWVUQXRIVXhEcWh1UVphMUV4R1hveVZkZXBnWXNkR1J0UHdJU3ZCaWRyWUVGWmEyZmRXQmlVR21OOUF1eVpUR1E1QnlEWHJad0RSSGFNSkJpb1l0a3JEMkVpVUxTNzhKUlVEZU5tOVJFalFJT21ZY0xvV29iVW1jR0ZsblJWc04ta0VLWGowTDdB",
+    "title": "Police ID pedestrian, still looking for driver in deadly hit-and-run - Richmond Times-Dispatch",
+    "published": "2026-12-06T18:30:00+00:00",
+    "source": "google-news:hit-and-run pedestrian \"Rhode Island\"",
+    "attempts": 1
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT3ZKUkhoaVM5Z1ZQNHEwOXJxb2o3S18wNjQxQnZtMnJ5Y0o3SW9wVGgwazJINllnOXJwQjg1LWRNRjRNQWhQTnpiVlRBa3BiS19md2JmeHhqQVlxYllMRjI4U3ZFMEZXVHM0bjJ5QTc4RVpBVnZyV3JNNm4xUFpNMmpMTjJ4SmxWZkY1SmpCbWNuTnoxaWp3NHc3SUVqQTBWenY5dlByVnN5VEtF",
+    "title": "Man in Wheelchair Struck and Killed on Indy’s East Side - NewsBreak: Local News & Alerts",
+    "published": "2026-12-05T14:51:02+00:00",
     "source": "google-news:(scooter OR wheelchair) (struck OR hit) car \"Rhode Island\"",
     "attempts": 1
   }
